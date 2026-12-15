@@ -1,0 +1,13 @@
+{
+  "name": "tft-meta-builder",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "聯盟戰棋 TFT 攻略、陣容推薦與互動棋盤試組工具（每日自動同步 OP.GG 最新數據）",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "sync": "node scripts/sync-tft-data.mjs"
+  }
+}
